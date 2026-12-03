@@ -1,8 +1,9 @@
 import { readdir, readFile } from "node:fs/promises";
 
 const root = new URL("../", import.meta.url);
+const localeFilePattern = /^[a-z]{2,3}(?:_[A-Za-z0-9]{2,3})?\.json$/;
 const files = (await readdir(root))
-  .filter((file) => file.endsWith(".json"))
+  .filter((file) => localeFilePattern.test(file))
   .sort();
 const errors = [];
 const locales = new Map();

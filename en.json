@@ -405,10 +405,10 @@
     "message": "Found on"
   },
   "whiteToMove": {
-    "message": "White to move"
+    "message": "White"
   },
   "blackToMove": {
-    "message": "Black to move"
+    "message": "Black"
   },
   "sideToMove": {
     "message": "Side to move"
