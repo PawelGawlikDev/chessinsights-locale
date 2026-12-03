@@ -10,8 +10,9 @@ only, not the extension source code or website translations.
 2. Edit `pl.json` to improve Polish, or copy `en.json` to a new browser-supported
    locale filename, such as `de.json` or `pt_BR.json`.
 3. Translate each `message` value. Keep the message keys unchanged.
-4. Run `node scripts/validate.mjs` (Node.js 24 or newer).
-5. Open a pull request describing the language and changes.
+4. Run `bun run validate` (Bun 1.4.2 or newer).
+5. Create the commit with `bun run commit` (see below).
+6. Open a pull request describing the language and changes.
 
 English (`en.json`) is the source of truth. Each locale must have the same keys.
 Keep placeholders such as `$1` and `$NAME$`, any placeholder definitions, URLs,
@@ -31,6 +32,27 @@ Example:
 You can edit files directly on GitHub; the validation workflow checks pull
 requests without needing access to the extension's private repository.
 Only maintainers should add, remove, or rename source keys to match app changes.
+
+## Commit messages
+
+This repository uses [Commitizen](https://github.com/commitizen/cz-cli) with the
+[Conventional Commits](https://www.conventionalcommits.org/) adapter so pull
+requests get a consistent, readable title and history.
+
+```sh
+bun install
+bun run commit
+```
+
+`bun run commit` prompts for the change type, scope, short description, and
+optional body instead of opening `git commit` directly. For example:
+
+```text
+feat(pl): add translations for game and course links
+```
+
+Typical change types are `feat` for new translations or keys, `fix` for wording
+corrections, and `docs` or `chore` for tooling and documentation changes.
 
 ## Releases and integration
 

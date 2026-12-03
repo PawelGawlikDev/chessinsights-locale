@@ -405,10 +405,10 @@
     "message": "Znaleziono na"
   },
   "whiteToMove": {
-    "message": "Ruch białych"
+    "message": "Białe"
   },
   "blackToMove": {
-    "message": "Ruch czarnych"
+    "message": "Czarne"
   },
   "sideToMove": {
     "message": "Strona na ruchu"
