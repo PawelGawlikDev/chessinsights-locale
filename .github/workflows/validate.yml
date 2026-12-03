@@ -16,7 +16,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: oven-sh/setup-bun@v2
-         with:
+        with:
           bun-version: "1.4.2"
       - run: bun install --frozen-lockfile
       - run: bun run validate
