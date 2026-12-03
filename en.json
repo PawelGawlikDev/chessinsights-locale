@@ -383,6 +383,15 @@
   "openInChesscom": {
     "message": "Open in Chess.com"
   },
+  "chessableCourses": {
+    "message": "Chessable courses"
+  },
+  "chesscomGames": {
+    "message": "Chess.com games"
+  },
+  "chesscomNoGames": {
+    "message": "No games found for this position"
+  },
   "scanning": {
     "message": "Scanning…"
   },

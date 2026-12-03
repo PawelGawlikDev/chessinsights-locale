@@ -383,6 +383,15 @@
   "openInChesscom": {
     "message": "Otwórz w Chess.com"
   },
+  "chessableCourses": {
+    "message": "Kursy Chessable"
+  },
+  "chesscomGames": {
+    "message": "Partie na Chess.com"
+  },
+  "chesscomNoGames": {
+    "message": "Nie znaleziono partii dla tej pozycji"
+  },
   "scanning": {
     "message": "Skanowanie…"
   },
