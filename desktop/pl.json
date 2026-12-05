@@ -1,0 +1,162 @@
+{
+  "readerLibrary": { "message": "Twoja biblioteka" },
+  "readerImportBook": { "message": "Importuj książkę" },
+  "readerImporting": { "message": "Importowanie…" },
+  "readerLibraryEmpty": {
+    "message": "Twoje książki pozostają na tym urządzeniu. Zaimportuj PDF, ePub lub DjVu, aby zacząć czytać."
+  },
+  "readerBookPage": { "message": "Strona $1 z $2" },
+  "readerReadyToOpen": { "message": "Gotowa do otwarcia" },
+  "readerRemoveBookLabel": { "message": "Usuń $1" },
+  "readerRemoveBookConfirm": {
+    "message": "Usunąć tę książkę i zapisane pozycje? Oryginalny plik pozostanie bez zmian."
+  },
+  "readerRemove": { "message": "Usuń" },
+  "readerKeepBook": { "message": "Zachowaj książkę" },
+  "readerLibraryFooter": {
+    "message": "Książki, pozycje i postępy. Zapisane lokalnie. Bez konta."
+  },
+  "readerPreviousPage": { "message": "Poprzednia strona" },
+  "readerNextPage": { "message": "Następna strona" },
+  "readerPage": { "message": "Strona" },
+  "readerOf": { "message": "z $1" },
+  "readerPageNumber": { "message": "Numer strony" },
+  "readerZoomOut": { "message": "Pomniejsz" },
+  "readerZoomIn": { "message": "Powiększ" },
+  "readerResetZoom": { "message": "Dopasuj do szerokości" },
+  "readerEpubScanUnavailable": {
+    "message": "ePub z płynnym układem · skanowanie diagramów niedostępne"
+  },
+  "readerAnalyzingPage": { "message": "Analiza strony $1 · $2/$3" },
+  "readerDiagramSummary": { "message": "$1 diagramów · $2/$3 stron" },
+  "readerBookImportLabel": { "message": "Importuj książkę PDF, ePub lub DjVu" },
+  "readerNextChapter": { "message": "Twój kolejny rozdział zaczyna się tutaj" },
+  "readerOpenBook": { "message": "Otwórz książkę" },
+  "readerHideLibrary": { "message": "Ukryj bibliotekę" },
+  "readerShowLibrary": { "message": "Pokaż bibliotekę" },
+  "readerReaderTools": { "message": "Narzędzia czytnika" },
+  "readerLibraryTab": { "message": "Biblioteka" },
+  "readerSavedPositions": { "message": "Zapisane pozycje" },
+  "readerLocalOffline": { "message": "Lokalnie i offline" },
+  "readerSavedEmpty": {
+    "message": "Zapisz pozycję przyciskiem „Zapisz pozycję” nad szachownicą. Pozostanie powiązana ze stroną książki."
+  },
+  "readerOpenPositionLabel": { "message": "Otwórz pozycję $1 ze strony $2" },
+  "readerPositionNumber": { "message": "Pozycja $1" },
+  "readerOpenAnalysis": { "message": "Otwórz analizę" },
+  "readerWithVariations": { "message": "z wariantami" },
+  "readerDeletePositionLabel": { "message": "Usuń zapisaną pozycję $1" },
+  "readerNoteLabel": { "message": "Notatka do pozycji $1" },
+  "readerNotePlaceholder": { "message": "Dodaj notatkę…" },
+  "readerBookReader": { "message": "Czytnik książek" },
+  "readerRetrySaving": { "message": "Ponów zapis" },
+  "readerBookDiagramAnalysis": { "message": "Analiza diagramów w książce" },
+  "readerRetryPages": { "message": "Ponów analizę pozostałych stron" },
+  "readerCouldNotOpen": { "message": "Nie udało się otworzyć książki" },
+  "readerChooseAnother": { "message": "Wybierz inną książkę" },
+  "readerOpeningBook": { "message": "Otwieranie książki…" },
+  "readerReadingLocal": { "message": "Wczytywanie z lokalnej biblioteki." },
+  "readerEmptyTitle": {
+    "message": "Książka. Szachownica. Przestrzeń do odkrywania."
+  },
+  "readerEmptyHint": {
+    "message": "Otwórz książkę PDF, ePub lub DjVu. Znajdziemy diagramy w plikach PDF i DjVu, abyś mógł analizować je obok strony."
+  },
+  "readerOpenFirstBook": { "message": "Otwórz pierwszą książkę" },
+  "readerDropHint": {
+    "message": "lub upuść tu PDF, ePub albo DjVu · do 200 MB"
+  },
+  "readerAnalysisBoard": { "message": "Szachownica do analizy" },
+  "readerChessAnalysis": { "message": "Analiza szachowa" },
+  "readerOpenSaved": { "message": "Otwórz zapisane pozycje" },
+  "readerSavePosition": { "message": "Zapisz pozycję" },
+  "readerMoveInput": { "message": "Ruch w notacji SAN" },
+  "readerMovePlaceholder": { "message": "Zagraj ruch, np. Nf3" },
+  "readerPlay": { "message": "Zagraj" },
+  "readerPositionFen": { "message": "Pozycja / FEN" },
+  "readerCurrentPosition": { "message": "Bieżąca pozycja" },
+  "readerCurrentFen": { "message": "Bieżący FEN" },
+  "readerLoadAnother": { "message": "Wczytaj inną pozycję" },
+  "readerFenInput": { "message": "FEN do wczytania" },
+  "readerPasteFen": { "message": "Wklej FEN" },
+  "readerLoadFen": { "message": "Wczytaj FEN" },
+  "readerFenHint": {
+    "message": "Porównaj rozpoznaną pozycję, stronę na ruchu i prawa do roszady z książką."
+  },
+  "readerIllegalMove": {
+    "message": "Ten ruch jest tutaj niedozwolony. Użyj notacji SAN, np. Nf3 lub O-O."
+  },
+  "readerInvalidPosition": {
+    "message": "Ta pozycja jest nieprawidłowa. Sprawdź FEN i spróbuj ponownie."
+  },
+  "readerPageScroll": { "message": "Strona książki, przewiń, aby czytać" },
+  "readerAnalyzeDiagram": { "message": "Analizuj diagram $1 na stronie $2" },
+  "readerClickAnalyze": { "message": "Kliknij, aby przeanalizować tę pozycję" },
+  "readerAnalyzePosition": { "message": "Analizuj pozycję" },
+  "readerPageText": { "message": "Strona $1. $2" },
+  "readerRendering": { "message": "Renderowanie strony…" },
+  "readerDiagramHint": {
+    "message": "Kliknij podświetlony diagram, aby przeanalizować go na szachownicy."
+  },
+  "readerNoDiagrams": {
+    "message": "Strona przeanalizowana. Nie znaleziono diagramów do rozegrania."
+  },
+  "readerWaitingAnalysis": {
+    "message": "Ta strona czeka na analizę diagramów. Możesz czytać dalej."
+  },
+  "readerRenderError": {
+    "message": "Nie udało się wyświetlić tej strony. Spróbuj otworzyć inną stronę lub ponownie otwórz książkę."
+  },
+  "readerEpubBook": { "message": "Książka ePub" },
+  "readerEpubNote": {
+    "message": "Położenie w ePub zależy od układu tekstu. Skanowanie diagramów jest dostępne na stronach PDF i DjVu."
+  },
+  "readerEpubError": { "message": "Nie udało się wyświetlić ePub: $1" },
+  "readerSaveError": {
+    "message": "Nie udało się zapisać postępów: $1. Nie zamykaj okna i sprawdź dostępną pamięć przed ponowną próbą."
+  },
+  "readerLibraryError": {
+    "message": "Nie udało się otworzyć lokalnej biblioteki: $1"
+  },
+  "readerBookTooLarge": { "message": "Wybierz książkę mniejszą niż 200 MB." },
+  "readerRemoveError": { "message": "Nie udało się usunąć książki: $1" },
+  "readerBookOpenError": {
+    "message": "Nie udało się otworzyć książki: $1. Pliki PDF zabezpieczone hasłem należy odblokować przed importem."
+  },
+  "readerScanError": {
+    "message": "Skanowanie diagramów zatrzymane: $1. Ukończone strony zostały zapisane."
+  },
+  "readerInvalidBook": {
+    "message": "Wybierz poprawny plik PDF, ePub lub DjVu."
+  },
+  "readerSavedFromPage": { "message": "Pozycja zapisana ze strony $1" },
+  "readerAutomaticAnalysis": {
+    "message": "Diagramy są analizowane automatycznie. Kliknij jeden, aby otworzyć go na szachownicy."
+  },
+  "readerSavingChanges": { "message": "Zapisywanie zmian…" },
+  "readerSavedOnDevice": { "message": "Zapisano na tym urządzeniu" },
+  "readerBooksPrivate": {
+    "message": "Twoje książki nie opuszczają tego urządzenia"
+  },
+  "readerPageShortcuts": { "message": "Page Up / Down — przewijanie" },
+  "readerDropBook": { "message": "Upuść książkę, aby ją otworzyć" },
+  "readerBookDocument": { "message": "Dokument książki, przewiń, aby czytać" },
+  "readerBookPageLabel": { "message": "Strona książki $1" },
+  "readerDjvuEmpty": { "message": "Ta książka DjVu nie ma stron." },
+  "readerAlreadyAnalyzing": { "message": "Strona jest już analizowana." },
+  "readerWorkerStopped": {
+    "message": "Proces analizy zatrzymał się. Ponów skanowanie pozostałych stron."
+  },
+  "readerPageReadError": { "message": "Nie udało się odczytać strony PDF." },
+  "readerAnalysisCancelled": { "message": "Analiza książki anulowana." },
+  "readerCloseWindows": {
+    "message": "Zamknij inne okna czytnika i spróbuj ponownie."
+  },
+  "readerWriteCancelled": { "message": "Zapis biblioteki anulowany." },
+  "readerMissingBook": {
+    "message": "Brakuje pliku tej książki. Usuń wpis i ponownie zaimportuj plik."
+  },
+  "readerSideToMove": { "message": "Strona na ruchu" },
+  "readerWhiteToMove": { "message": "Białe na ruchu" },
+  "readerBlackToMove": { "message": "Czarne na ruchu" }
+}

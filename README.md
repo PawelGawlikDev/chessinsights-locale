@@ -1,20 +1,24 @@
-# ChessInsights.ai extension translations
+# ChessInsights.ai translations
 
 Community translations for the [ChessInsights.ai](https://chess-insights.app)
-browser extension. This repository contains translations and contribution tooling
-only, not the extension source code or website translations.
+browser extension and desktop reader. This repository contains translations and
+contribution tooling only, not the application source code or website translations.
 
 ## Contribute
 
 1. Fork this repository and create a branch.
-2. Edit `pl.json` to improve Polish, or copy `en.json` to a new browser-supported
-   locale filename, such as `de.json` or `pt_BR.json`.
+2. Edit `pl.json` to improve extension Polish or `desktop/pl.json` for the
+   desktop reader. To add a language, copy the corresponding English catalog
+   (`en.json` or `desktop/en.json`) to a new locale filename such as `de.json`.
 3. Translate each `message` value. Keep the message keys unchanged.
 4. Run `bun run validate` (Bun 1.4.2 or newer).
 5. Create the commit with `bun run commit` (see below).
 6. Open a pull request describing the language and changes.
 
-English (`en.json`) is the source of truth. Each locale must have the same keys.
+English (`en.json` and `desktop/en.json`) is the source of truth for each
+catalog. Each locale within a catalog must have the same keys. Desktop-only
+messages live in `desktop/` so they do not inflate extension translation
+coverage or ship in the extension.
 Keep placeholders such as `$1` and `$NAME$`, any placeholder definitions, URLs,
 and markup intact. Do not translate product names such as ChessInsights.ai,
 Lichess, or Chess.com. Prefer clear, concise wording that fits buttons and menus.
@@ -57,8 +61,10 @@ corrections, and `docs` or `chore` for tooling and documentation changes.
 ## Releases and integration
 
 The extension consumes a pinned commit of this repository as a Git submodule.
-Merged translations appear in a future extension release after maintainers
-update that pin; they are not downloaded at runtime.
+The desktop reader imports only `desktop/*.json` from that same pinned commit;
+it does not import the validation scripts or extension messages. Merged
+translations appear in a future app release after maintainers update that pin;
+they are not downloaded at runtime.
 
 ## License
 
