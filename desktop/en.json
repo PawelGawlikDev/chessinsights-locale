@@ -1,0 +1,154 @@
+{
+  "readerLibrary": { "message": "Your library" },
+  "readerImportBook": { "message": "Import book" },
+  "readerImporting": { "message": "Importing…" },
+  "readerLibraryEmpty": {
+    "message": "Your books stay on this device. Import a PDF, ePub, or DjVu to start reading."
+  },
+  "readerBookPage": { "message": "Page $1 of $2" },
+  "readerReadyToOpen": { "message": "Ready to open" },
+  "readerRemoveBookLabel": { "message": "Remove $1" },
+  "readerRemoveBookConfirm": {
+    "message": "Remove this book and its saved positions? Your original file is unchanged."
+  },
+  "readerRemove": { "message": "Remove" },
+  "readerKeepBook": { "message": "Keep book" },
+  "readerLibraryFooter": {
+    "message": "Books, positions, and progress. Saved locally. No account needed."
+  },
+  "readerPreviousPage": { "message": "Previous page" },
+  "readerNextPage": { "message": "Next page" },
+  "readerPage": { "message": "Page" },
+  "readerOf": { "message": "of $1" },
+  "readerPageNumber": { "message": "Page number" },
+  "readerZoomOut": { "message": "Zoom out" },
+  "readerZoomIn": { "message": "Zoom in" },
+  "readerResetZoom": { "message": "Reset to fit width" },
+  "readerEpubScanUnavailable": {
+    "message": "Reflowable ePub · diagram scanning unavailable"
+  },
+  "readerAnalyzingPage": { "message": "Analyzing page $1 · $2/$3" },
+  "readerDiagramSummary": { "message": "$1 diagrams · $2/$3 pages" },
+  "readerBookImportLabel": { "message": "Import PDF, ePub, or DjVu book" },
+  "readerNextChapter": { "message": "Your next chapter starts here" },
+  "readerOpenBook": { "message": "Open book" },
+  "readerHideLibrary": { "message": "Hide library" },
+  "readerShowLibrary": { "message": "Show library" },
+  "readerReaderTools": { "message": "Reader tools" },
+  "readerLibraryTab": { "message": "Library" },
+  "readerSavedPositions": { "message": "Saved positions" },
+  "readerLocalOffline": { "message": "Local & offline" },
+  "readerSavedEmpty": {
+    "message": "Save a position using “Save position” above the board. It stays linked to its book page."
+  },
+  "readerOpenPositionLabel": { "message": "Open position $1 from page $2" },
+  "readerPositionNumber": { "message": "Position $1" },
+  "readerOpenAnalysis": { "message": "Open analysis" },
+  "readerWithVariations": { "message": "with variations" },
+  "readerDeletePositionLabel": { "message": "Delete saved position $1" },
+  "readerNoteLabel": { "message": "Note for position $1" },
+  "readerNotePlaceholder": { "message": "Add a study note…" },
+  "readerBookReader": { "message": "Book reader" },
+  "readerRetrySaving": { "message": "Retry saving" },
+  "readerBookDiagramAnalysis": { "message": "Book diagram analysis" },
+  "readerRetryPages": { "message": "Retry remaining pages" },
+  "readerCouldNotOpen": { "message": "Couldn’t open this book" },
+  "readerChooseAnother": { "message": "Choose another book" },
+  "readerOpeningBook": { "message": "Opening your book…" },
+  "readerReadingLocal": { "message": "Reading from your local library." },
+  "readerEmptyTitle": { "message": "A book. A board. Room to explore." },
+  "readerEmptyHint": {
+    "message": "Open a PDF, ePub, or DjVu book. We’ll find diagrams in PDFs and DjVu files, so you can play through them beside the page."
+  },
+  "readerOpenFirstBook": { "message": "Open your first book" },
+  "readerDropHint": {
+    "message": "or drop a PDF, ePub, or DjVu here · up to 200 MB"
+  },
+  "readerAnalysisBoard": { "message": "Analysis board" },
+  "readerChessAnalysis": { "message": "Chess analysis" },
+  "readerOpenSaved": { "message": "Open saved positions" },
+  "readerSavePosition": { "message": "Save position" },
+  "readerMoveInput": { "message": "Move in SAN notation" },
+  "readerMovePlaceholder": { "message": "Play a move, e.g. Nf3" },
+  "readerPlay": { "message": "Play" },
+  "readerPositionFen": { "message": "Position / FEN" },
+  "readerCurrentPosition": { "message": "Current position" },
+  "readerCurrentFen": { "message": "Current FEN" },
+  "readerLoadAnother": { "message": "Load another position" },
+  "readerFenInput": { "message": "FEN to load" },
+  "readerPasteFen": { "message": "Paste FEN" },
+  "readerLoadFen": { "message": "Load FEN" },
+  "readerFenHint": {
+    "message": "Check the recognized position, side to move, and castling rights against the book."
+  },
+  "readerIllegalMove": {
+    "message": "That move is not legal here. Use SAN, for example Nf3 or O-O."
+  },
+  "readerInvalidPosition": {
+    "message": "This position is invalid. Check the FEN and try again."
+  },
+  "readerPageScroll": { "message": "Book page, scroll to read" },
+  "readerAnalyzeDiagram": { "message": "Analyze diagram $1 on page $2" },
+  "readerClickAnalyze": { "message": "Click to analyze this position" },
+  "readerAnalyzePosition": { "message": "Analyze position" },
+  "readerPageText": { "message": "Page $1. $2" },
+  "readerRendering": { "message": "Rendering page…" },
+  "readerDiagramHint": {
+    "message": "Click a highlighted diagram to explore it on the board."
+  },
+  "readerNoDiagrams": {
+    "message": "Page analyzed. No playable diagrams found."
+  },
+  "readerWaitingAnalysis": {
+    "message": "This page is waiting for diagram analysis. You can keep reading."
+  },
+  "readerRenderError": {
+    "message": "This page could not be displayed. Try another page or reopen the book."
+  },
+  "readerEpubBook": { "message": "ePub book" },
+  "readerEpubNote": {
+    "message": "ePub locations depend on text flow. Diagram scanning is available for PDF and DjVu pages."
+  },
+  "readerEpubError": { "message": "Could not display this ePub: $1" },
+  "readerSaveError": {
+    "message": "Could not save your progress: $1. Keep this window open and retry after checking available storage."
+  },
+  "readerLibraryError": { "message": "Could not open your local library: $1" },
+  "readerBookTooLarge": { "message": "Choose a book smaller than 200 MB." },
+  "readerRemoveError": { "message": "Could not remove this book: $1" },
+  "readerBookOpenError": {
+    "message": "Could not open this book: $1. Password-protected PDFs must be unlocked before import."
+  },
+  "readerScanError": {
+    "message": "Diagram scanning stopped: $1. Your completed pages are saved."
+  },
+  "readerInvalidBook": { "message": "Choose a valid PDF, ePub, or DjVu book." },
+  "readerSavedFromPage": { "message": "Position saved from page $1" },
+  "readerAutomaticAnalysis": {
+    "message": "Diagrams are analyzed automatically. Click one to put it on the board."
+  },
+  "readerSavingChanges": { "message": "Saving changes…" },
+  "readerSavedOnDevice": { "message": "Saved on this device" },
+  "readerBooksPrivate": { "message": "Your books never leave this device" },
+  "readerPageShortcuts": { "message": "Page Up / Down to read" },
+  "readerDropBook": { "message": "Drop a book to open it" },
+  "readerBookDocument": { "message": "Book document, scroll to read" },
+  "readerBookPageLabel": { "message": "Book page $1" },
+  "readerDjvuEmpty": { "message": "This DjVu book has no pages." },
+  "readerAlreadyAnalyzing": { "message": "A page is already being analyzed." },
+  "readerWorkerStopped": {
+    "message": "The analysis worker stopped. Retry scanning the remaining pages."
+  },
+  "readerPageReadError": { "message": "Could not read the PDF page." },
+  "readerAnalysisCancelled": { "message": "Book analysis cancelled." },
+  "readerCloseWindows": {
+    "message": "Close other reader windows and try again."
+  },
+  "readerWriteCancelled": { "message": "Library write cancelled." },
+  "readerMissingBook": {
+    "message": "This book is missing. Remove the entry and import the file again."
+  },
+  "readerSideToMove": { "message": "Side to move" },
+  "readerWhiteToMove": { "message": "White to move" },
+  "readerBlackToMove": { "message": "Black to move" }
+}
