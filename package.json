@@ -2,6 +2,11 @@
   "name": "chessinsights-locale",
   "version": "1.0.0",
   "private": true,
+  "exports": {
+    "./desktop/*": "./desktop/*",
+    "./*.json": "./*.json",
+    "./package.json": "./package.json"
+  },
   "description": "Community translations for the ChessInsights.ai browser extension.",
   "license": "MIT",
   "repository": {
