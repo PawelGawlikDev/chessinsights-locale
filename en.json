@@ -1,4 +1,6 @@
 {
+  "desktopAppInfo": { "message": "ChessInsights is also available for desktop: study books and analyze positions on your computer." },
+  "desktopAppLink": { "message": "Explore the desktop app" },
   "loading": {
     "message": "Loading..."
   },
