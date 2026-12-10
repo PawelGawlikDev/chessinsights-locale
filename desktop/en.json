@@ -214,5 +214,18 @@
   "desktopSaveGame": { "message": "Save game" },
   "desktopRemoveGame": { "message": "Remove game" },
   "desktopRemoveGameConfirm": { "message": "Remove this saved game from this device?" },
-  "desktopGameSaved": { "message": "Game saved on this device." }
+  "desktopGameSaved": { "message": "Game saved on this device." },
+  "desktopCheckUpdates": { "message": "Check for updates" },
+  "desktopCheckingUpdates": { "message": "Checking for updates…" },
+  "desktopUpdateAvailable": { "message": "Version $1 is available." },
+  "desktopUpdateInstall": { "message": "Install update" },
+  "desktopUpdateInstalling": { "message": "Installing update…" },
+  "desktopUpdateCurrent": { "message": "ChessInsights is up to date." },
+  "desktopUpdateError": { "message": "Could not check or install updates. Check your connection and try again." },
+  "desktopUpdateSaveFirst": { "message": "Save your work before installing. The app will close or restart." },
+  "desktopSupport": { "message": "Support" },
+  "desktopSupportDescription": { "message": "Support development through Ko-fi or a Chess.com Premium purchase using our referral link." },
+  "desktopSupportKofi": { "message": "Support on Ko-fi" },
+  "desktopSupportChesscom": { "message": "Chess.com Premium (referral link)" },
+  "desktopSupportOpenError": { "message": "Could not open your browser. Please try again." }
 }

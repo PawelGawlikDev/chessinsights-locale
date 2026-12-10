@@ -222,5 +222,18 @@
   "desktopSaveGame": { "message": "Zapisz partię" },
   "desktopRemoveGame": { "message": "Usuń partię" },
   "desktopRemoveGameConfirm": { "message": "Usunąć tę partię z urządzenia?" },
-  "desktopGameSaved": { "message": "Partia zapisana na tym urządzeniu." }
+  "desktopGameSaved": { "message": "Partia zapisana na tym urządzeniu." },
+  "desktopCheckUpdates": { "message": "Sprawdź aktualizacje" },
+  "desktopCheckingUpdates": { "message": "Sprawdzanie aktualizacji…" },
+  "desktopUpdateAvailable": { "message": "Dostępna jest wersja $1." },
+  "desktopUpdateInstall": { "message": "Zainstaluj aktualizację" },
+  "desktopUpdateInstalling": { "message": "Instalowanie aktualizacji…" },
+  "desktopUpdateCurrent": { "message": "ChessInsights jest aktualny." },
+  "desktopUpdateError": { "message": "Nie udało się sprawdzić lub zainstalować aktualizacji. Sprawdź połączenie i spróbuj ponownie." },
+  "desktopUpdateSaveFirst": { "message": "Zapisz pracę przed instalacją. Aplikacja zostanie zamknięta lub uruchomiona ponownie." },
+  "desktopSupport": { "message": "Wesprzyj" },
+  "desktopSupportDescription": { "message": "Wesprzyj rozwój przez Ko-fi lub kup Chess.com Premium przez nasz link partnerski." },
+  "desktopSupportKofi": { "message": "Wesprzyj przez Ko-fi" },
+  "desktopSupportChesscom": { "message": "Chess.com Premium (link partnerski)" },
+  "desktopSupportOpenError": { "message": "Nie udało się otworzyć przeglądarki. Spróbuj ponownie." }
 }
